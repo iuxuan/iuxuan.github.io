@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fdfcfa">
+  <title>Junyan Xuan · 禤俊延 | 个人作品集</title>
+  <meta name="description" content="禤俊延（Junyan Xuan）的个人作品集：气象智能体、数字人播报、高光谱遥感研究与开源贡献。">
+  <link rel="icon" href="assets/iuxuan.jpg">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="assets/lucide.min.js"></script>
+  <script defer src="main.js"></script>
+</head>
+<body id="home">
+  <header>
+    <div class="wrap masthead">
+      <a class="identity" href="#home"><img src="assets/iuxuan.jpg" alt="" width="38" height="38">iuxuan</a>
+      <nav id="nav" aria-label="主导航">
+        <a href="#home" aria-current="location" data-en="Home">首页</a>
+        <a href="#work" data-en="Projects">项目</a>
+        <a href="#about" data-en="About">关于我</a>
+        <a href="https://blog.csdn.net/qq_64229222" target="_blank" rel="noopener"><span data-en="Blog">博客</span> <i data-lucide="arrow-up-right"></i></a>
+      </nav>
+      <div class="tools">
+        <button type="button" class="language" aria-label="Switch to English" title="Switch to English"><i data-lucide="languages"></i><span>EN</span></button>
+        <span class="rule"></span>
+        <a class="icon" aria-label="GitHub" title="GitHub" href="https://github.com/iuxuan" target="_blank" rel="noopener"><i class="hub" data-lucide="github"></i></a>
+        <button class="icon menu" aria-label="菜单" aria-expanded="false" aria-controls="nav" type="button"><i data-lucide="menu"></i></button>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section class="intro" aria-labelledby="name">
+      <img class="landscape" alt="" src="assets/observatory.webp" fetchpriority="high" width="2172" height="724">
+      <div class="wrap">
+        <div class="lead">
+          <p class="hello" data-en="Hello, I’m 禤俊延">你好，我是禤俊延</p>
+          <h1 id="name">Junyan Xuan<span>.</span></h1>
+          <p class="summary" data-en="I build AI agents for weather forecasting and reporting, and research how to identify land cover in hyperspectral imagery.">专注于 AI Agent 开发与高光谱遥感研究。<br>我用 AI 做气象问答、辅助预报和数字人播报。</p>
+          <div class="actions">
+            <a class="button primary" href="#work"><span data-en="View projects">查看项目</span><i data-lucide="arrow-down"></i></a>
+            <a class="button" href="mailto:iuxuan1109@gmail.com"><i data-lucide="mail"></i><span data-en="Contact me">联系我</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="work" class="wrap section">
+      <div class="section-head">
+        <h2><span data-en="Selected projects">精选项目</span> <sup>06</sup></h2>
+        <div class="filters" role="group" aria-label="项目分类">
+          <button type="button" aria-pressed="true" data-filter="all" data-en="All">全部</button>
+          <button type="button" aria-pressed="false" data-filter="ai" data-en="AI applications">AI 应用</button>
+          <button type="button" aria-pressed="false" data-filter="research" data-en="Research">遥感研究</button>
+          <button type="button" aria-pressed="false" data-filter="oss" data-en="Open source">开源贡献</button>
+        </div>
+      </div>
+      <div id="projects" aria-live="polite"></div>
+    </section>
+    <section id="about" class="wrap section">
+      <h2 data-en="About me">关于我</h2>
+      <div class="bio">
+        <p data-en="I'm Junyan Xuan, also known as iuxuan. My work starts with two questions: what can an image tell us about the land, and how can weather data help a forecaster?">我是禤俊延，在 GitHub 上叫 iuxuan。我关心两个问题：怎样从遥感影像里识别地物，又怎样让气象数据真正帮到预报员？</p>
+        <p data-en="I study hyperspectral classification and adaptation across scenes with WyuAILab. In weather applications, I work on retrieval, model serving and the workflows that turn forecasts into reports and broadcasts.">在五邑大学 AI 实验室，我参与高光谱图像分类与跨场景迁移研究。在气象项目中，我做过知识检索、模型服务接入，也参与了从生成预报报告到制作播报视频的流程开发。</p>
+        <div class="links">
+          <a href="https://github.com/WyuAILab" target="_blank" rel="noopener">WyuAILab <i data-lucide="arrow-up-right"></i></a>
+          <a href="https://github.com/iuxuan" target="_blank" rel="noopener">GitHub <i data-lucide="arrow-up-right"></i></a>
+          <a href="https://blog.csdn.net/qq_64229222" target="_blank" rel="noopener">CSDN <i data-lucide="arrow-up-right"></i></a>
+        </div>
+      </div>
+      <div class="contact">
+        <span data-en="Get in touch">联系我</span>
+        <div><a href="mailto:iuxuan1109@gmail.com">iuxuan1109@gmail.com</a>
+          <button type="button" class="icon copy" aria-label="复制邮箱" title="复制邮箱"><i data-lucide="copy"></i></button>
+        </div>
+        <small role="status"></small>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap">
+    <span>© 2026 Junyan Xuan</span>
+    <a href="#home"><span data-en="Back to top">回到顶部</span><i data-lucide="arrow-up"></i></a>
+  </footer>
+  <dialog aria-labelledby="case-title">
+    <form method="dialog"><button class="icon close" autofocus aria-label="关闭" title="关闭"><i data-lucide="x"></i></button></form>
+    <div id="case-body"></div>
+  </dialog>
+</body>
+</html>
